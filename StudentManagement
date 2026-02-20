@@ -1,0 +1,8 @@
+class Main {
+    public static void main(String[] args) {
+int sum = firstnumber + secondnumber;
+    
+     System.out.println("Sum = " + sum);
+}
+}
+    
